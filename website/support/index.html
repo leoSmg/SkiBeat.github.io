@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hilfe &amp; Kontakt – SkiBeat</title>
+<meta name="description" content="Antworten auf häufige Fragen zu SkiBeat und Kontakt zum Support.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 100 73" aria-hidden="true"><path d="M12 69.4 42 5.8l16 32.2 12-17.5 20 48.9z"/></svg>SkiBeat</a>
+    <nav class="top"><a href="../">Start</a></nav>
+  </header>
+  <main>
+    <h1 style="font-size:32px">Hilfe &amp; Kontakt</h1>
+    <p class="lead" style="margin:0">Du kommst nicht weiter? Schreib uns – wir antworten meist innerhalb von zwei Tagen.</p>
+    <div class="actions" style="justify-content:flex-start;align-items:flex-start">
+      <a id="mail" class="btn" href="mailto:support@skibeat.app?subject=SkiBeat%20Support">E-Mail an den Support</a>
+    </div>
+    <p class="note">Hilfreich: iPhone-Modell, iOS-Version, Skigebiet und was genau passiert ist. In der App kannst du unter Einstellungen „Protokoll aufzeichnen“ einschalten und das Protokoll danach unter „Protokoll ansehen“ teilen.</p>
+
+    <section>
+      <h2>Häufige Fragen</h2>
+      <details><summary>Wie funktioniert SkiBeat?</summary>
+        <p>SkiBeat misst dein Tempo per GPS und stellt die Lautstärke deines iPhones nach deiner Kurve ein: leise beim Anstehen, lauter je schneller du fährst. Im Lift wird es automatisch leiser. Die Musik selbst kommt aus Apple Music, Spotify oder einer anderen App.</p></details>
+      <details><summary>Funktioniert es auch bei gesperrtem Bildschirm?</summary>
+        <p>Ja, wenn du den Standortzugriff auf „Immer“ stellst. Ob iOS die Lautstärke im Hintergrund ändern lässt, entscheidet am Ende iOS – bei Problemen hilft es, die Fahrt in der App zu starten, bevor du das iPhone einsteckst.</p></details>
+      <details><summary>Braucht SkiBeat Internet?</summary>
+        <p>Für Tempo und Lautstärke nicht. Karten kannst du vorher speichern. Freunde, Rangliste, Wetter und Lawinenlage brauchen eine Verbindung.</p></details>
+      <details><summary>Was kostet SkiBeat?</summary>
+        <p>Rund 2 € im Monat als Abo über deine Apple-ID. Den genauen Preis siehst du vor dem Kauf im App Store.</p></details>
+      <details><summary>Wie kündige ich mein Abo?</summary>
+        <p>In der App unter Einstellungen → Konto → „Abo verwalten“ oder auf dem iPhone unter Einstellungen → [dein Name] → Abonnements. Kündige spätestens 24 Stunden vor Ablauf; der Zugang bleibt bis zum Ende des bezahlten Monats.</p></details>
+      <details><summary>Wie bekomme ich mein Geld zurück?</summary>
+        <p>Erstattungen wickelt Apple ab: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Wir haben keinen Zugriff auf Zahlungen.</p></details>
+      <details><summary>Ich habe einen Code bekommen. Wie löse ich ihn ein?</summary>
+        <p>Im Abo-Bildschirm oder unter Einstellungen → Konto auf „Code einlösen“ tippen. Der Code läuft über den App Store und schaltet SkiBeat für die angegebene Zeit frei. Danach verlängert sich das Abo nur, wenn du es nicht kündigst – das siehst du vor dem Einlösen.</p></details>
+      <details><summary>Neues iPhone – ist mein Abo weg?</summary>
+        <p>Nein. Melde dich mit derselben Apple-ID an und tippe im Abo-Bildschirm auf „Käufe wiederherstellen“.</p></details>
+      <details><summary>Brauche ich ein Konto?</summary>
+        <p>Nein. Ein Konto ist nur für Freunde und Ranglisten nötig. Du kannst es in der App jederzeit löschen – ein Apple-Abo musst du zusätzlich kündigen.</p></details>
+      <details><summary>Wer sieht meinen Standort?</summary>
+        <p>Niemand, solange du „Standort mit Freunden teilen“ nicht einschaltest. Dann sehen ihn nur bestätigte Freunde, und nur während einer Fahrt. Deine Tages-Statistik und Spur bleiben auf deinem iPhone.</p></details>
+      <details><summary>Ein Einladungslink öffnet die App nicht.</summary>
+        <p>Installiere SkiBeat und tippe den Link danach noch einmal an. Öffnet er sich im Browser, tippe dort auf „SkiBeat öffnen“. Links aus manchen Apps (z. B. Instagram) öffnen sich im eingebauten Browser – dann „In Safari öffnen“ wählen.</p></details>
+      <details><summary>Ein Lift oder eine Piste fehlt auf der Karte.</summary>
+        <p>Die Kartendaten stammen von OpenStreetMap. Fehler kannst du dort selbst korrigieren oder uns schreiben.</p></details>
+    </section>
+  </main>
+  <footer class="bottom">
+    <a href="../">Start</a><a href="../agb/">AGB</a><a href="../datenschutz/">Datenschutz</a><a href="../impressum/">Impressum</a>
+    <p>English: write to us in English any time – we are happy to help.</p>
+  </footer>
+</div>
+<script src="../assets/config.js"></script>
+<script>
+  (function () {
+    var c = window.SKIBEAT || {}, m = document.getElementById("mail");
+    if (c.supportMail) m.href = "mailto:" + c.supportMail + "?subject=SkiBeat%20Support";
+  })();
+</script>
+</body>
+</html>

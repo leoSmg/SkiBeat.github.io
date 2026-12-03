@@ -1,0 +1,9 @@
+# Cloudflare Pages und Netlify lesen diese Datei (GitHub Pages ignoriert sie).
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+  Cache-Control: public, max-age=3600
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: interest-cohort=()
