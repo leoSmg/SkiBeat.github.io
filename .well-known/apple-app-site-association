@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["392LY23W8G.com.skibeat.app"],
+        "components": [
+          { "/": "/i/*", "comment": "Freundes-Einladung" },
+          { "/": "/s/*", "comment": "Geteilter Tages-Standort" }
+        ]
+      }
+    ]
+  }
+}
