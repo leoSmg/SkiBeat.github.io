@@ -6,10 +6,10 @@
 <title>Nicht gefunden – SkiBeat</title>
 <meta name="robots" content="noindex">
 <script>
-  // GitHub Pages kennt keine Rewrites: /i/<token> und /s/<token> landen hier und werden
+  // GitHub Pages kennt keine Rewrites: /i/<token>, /s/<token> und /p/<token> landen hier und werden
   // auf die Fallback-Form /i/?t=<token> umgeleitet. (Präfix für Projektseiten bleibt erhalten.)
   (function () {
-    var m = location.pathname.match(/^(.*)\/(i|s)\/([^\/]+)\/?$/);
+    var m = location.pathname.match(/^(.*)\/(i|s|p)\/([^\/]+)\/?$/);
     if (m) location.replace(m[1] + "/" + m[2] + "/?t=" + m[3] + location.hash);
   })();
 </script>

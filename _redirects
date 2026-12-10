@@ -1,4 +1,5 @@
-# Cloudflare Pages und Netlify: hübsche Links /i/<token> und /s/<token> ohne 404-Umweg
+# Cloudflare Pages und Netlify: hübsche Links /i/<token>, /s/<token> und /p/<token> ohne 404-Umweg
 # intern auf die Seite umschreiben (Status 200 = Rewrite, die Adresse bleibt stehen).
 /i/*  /i/index.html  200
 /s/*  /s/index.html  200
+/p/*  /p/index.html  200

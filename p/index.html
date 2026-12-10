@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skitag mit Freunden – SkiBeat</title>
+<meta name="description" content="Du bist zu einem Skitag eingeladen. Sag mit deinem Namen zu – ohne App und ohne Konto.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Skitag mit Freunden – SkiBeat">
+<meta property="og:description" content="Du bist zu einem Skitag eingeladen. Sag mit deinem Namen zu – ohne App und ohne Konto.">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  .plan { text-align: left; background: var(--surface); border-radius: var(--radius); padding: 18px 20px; margin: 22px auto 0; max-width: 26em; width: 100%; box-sizing: border-box; }
+  .plan dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; }
+  .plan dt { color: var(--muted); font-size: 15px; }
+  .plan dd { margin: 0; font-weight: 600; }
+  .plan a { color: inherit; }
+  form.answer { margin: 22px auto 0; max-width: 26em; width: 100%; display: flex; flex-direction: column; gap: 12px; }
+  form.answer input { font: inherit; padding: 14px 16px; border-radius: var(--radius); border: 1.5px solid var(--line); background: var(--bg); color: var(--txt); }
+  form.answer .row { display: flex; gap: 10px; }
+  form.answer .row .btn { flex: 1 1 0; min-width: 0; padding-left: 10px; padding-right: 10px; white-space: normal; cursor: pointer; }
+  .ok { color: var(--txt); font-weight: 600; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body class="link-page" data-kind="plan">
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 100 73" aria-hidden="true"><path d="M12 69.4 42 5.8l16 32.2 12-17.5 20 48.9z"/></svg>SkiBeat</a>
+  </header>
+</div>
+<main class="wrap">
+  <h1 id="title">Skitag mit Freunden</h1>
+  <p id="loading" class="lead">Lädt …</p>
+  <p id="status" class="error" role="alert" hidden></p>
+
+  <section id="plan" class="plan" hidden aria-label="Skitag">
+    <dl>
+      <dt>Tag</dt><dd id="day"></dd>
+      <dt>Gebiet</dt><dd id="area"></dd>
+      <dt id="meet-l" hidden>Treffpunkt</dt><dd id="meet" hidden></dd>
+      <dt>Dabei</dt><dd id="going"></dd>
+    </dl>
+  </section>
+
+  <form id="answer" class="answer" hidden novalidate>
+    <label for="name" class="note" style="text-align:left">Dein Name (sehen nur die Leute in diesem Skitag)</label>
+    <input id="name" name="name" maxlength="30" autocomplete="given-name" required placeholder="z. B. Lena">
+    <div class="row">
+      <button type="submit" class="btn" data-answer="yes">Bin dabei</button>
+      <button type="submit" class="btn ghost" data-answer="no">Bin nicht dabei</button>
+    </div>
+    <p id="done" class="ok" role="status" hidden></p>
+  </form>
+
+  <div class="actions" style="margin-top:26px">
+    <a id="open" class="btn ghost" href="#" aria-disabled="true">In SkiBeat öffnen</a>
+    <a id="store" class="badge" href="#" aria-disabled="true"><span><small>Laden im</small><b data-soon="Bald im App Store">App Store</b></span></a>
+  </div>
+  <p class="note" style="margin-top:22px">Ohne App: einfach hier zusagen. Mit SkiBeat siehst du den Treffpunkt auf der Pistenkarte und bekommst am Vorabend eine Erinnerung.<br>
+    Dein Name und deine Antwort werden gespeichert, bis der Skitag zwei Tage vorbei ist. Dein Browser merkt sich eine Zufallsnummer, damit du deine Antwort ändern kannst.</p>
+</main>
+<div class="wrap">
+  <footer class="bottom">
+    <a href="../support/">Hilfe</a><a href="../datenschutz/">Datenschutz</a><a href="../impressum/">Impressum</a>
+  </footer>
+</div>
+<script src="../assets/config.js"></script>
+<script src="../assets/plan.js"></script>
+</body>
+</html>
